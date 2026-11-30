@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Galahad (Glass Spider)" model="2" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="1aa5668a-7390-4f1d-b7cb-d07276847306" unitFileUUID="019f583e-d8a7-7d3b-810e-dc2fdcfd016d">
+			<pilot size="1" name="Jennifer" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="3c5809d4-8804-4d8f-be86-5685aa1dca31" ejected="false" autoeject="false"/>
+			<Game id="46"/>
+		</entity>
+
+		<entity chassis="Galahad (Glass Spider)" model="2" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="20aa46f0-fbc2-44ec-bb7c-18ff7b23ddf0" unitFileUUID="019f583e-d8a7-7d3b-810e-dc2fdcfd016d">
+			<pilot size="1" name="Samantha" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="eba7f40b-5ea7-4b2b-8ec5-5138edb5191c" ejected="false" autoeject="false"/>
+			<Game id="47"/>
+		</entity>
+
+		<entity chassis="Galahad (Glass Spider)" model="2" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="45f2a900-fc2a-4985-833b-e23e409dd926" unitFileUUID="019f583e-d8a7-7d3b-810e-dc2fdcfd016d">
+			<pilot size="1" name="Yueh-Shin" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="abda8226-a591-4268-a4e1-f942fefeed7c" ejected="false" autoeject="false"/>
+			<Game id="48"/>
+		</entity>
+
+		<entity chassis="Galahad (Glass Spider)" model="2" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="3b50bd56-d999-4f77-b378-7cd9a8ddbd56" unitFileUUID="019f583e-d8a7-7d3b-810e-dc2fdcfd016d">
+			<pilot size="1" name="Abigail" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="39820666-7882-434b-ba46-2a7896437a6b" ejected="false" autoeject="false"/>
+			<Game id="49"/>
+		</entity>
+
+		<entity chassis="Gnome Battle Armor" model="(Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="47ef716a-d3a4-41d1-b28c-7d52e9f31d67" unitFileUUID="019f583e-a24a-7489-8e17-644aa512e179">
+			<pilot size="5" name="Përparim" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="c3409517-ab82-41f0-a4f3-befd4d5a3b22" ejected="false"/>
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-Advanced SRM-2 Ammo" shots="2"/>
+			</location>
+			<Game id="50"/>
+		</entity>
+
+		<entity chassis="Gnome Battle Armor" model="(Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="e0d48039-1a01-43e5-88d2-a94fa900faf7" unitFileUUID="019f583e-a24a-7489-8e17-644aa512e179">
+			<pilot size="5" name="Roy" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="e793cf06-64fe-42f6-b131-776700b5009e" ejected="false"/>
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-Advanced SRM-2 Ammo" shots="2"/>
+			</location>
+			<Game id="51"/>
+		</entity>
+
+		<entity chassis="Gnome Battle Armor" model="(Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="cf0ba09f-8e88-4aa8-af9d-a7360631c8a4" unitFileUUID="019f583e-a24a-7489-8e17-644aa512e179">
+			<pilot size="5" name="Joe" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="76a7259f-c9bc-491d-975a-080efbc714da" ejected="false"/>
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-Advanced SRM-2 Ammo" shots="2"/>
+			</location>
+			<Game id="52"/>
+		</entity>
+
+</unit>

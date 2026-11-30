@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<MAPSETUP>
+    <BOARDWIDTH>16</BOARDWIDTH>
+    <BOARDHEIGHT>17</BOARDHEIGHT>
+    <MAPWIDTH>3</MAPWIDTH>
+    <MAPHEIGHT>2</MAPHEIGHT>
+    <BOARDS>/Map Set 6/16x17 Woodland</BOARDS>
+    <BOARDS>/AGoAC Maps/16x17 Grassland 3</BOARDS>
+    <BOARDS>rotate:/Map Set 6/16x17 Woodland</BOARDS>
+    <BOARDS>rotate:/Map Set 6/16x17 Woodland</BOARDS>
+    <BOARDS>/Beginner Box/16x17 Grassland 1</BOARDS>
+    <BOARDS>/Map Set 6/16x17 Woodland</BOARDS>
+</MAPSETUP>

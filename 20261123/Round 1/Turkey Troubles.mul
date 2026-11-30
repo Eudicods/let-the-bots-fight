@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Turkina" model="D" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="e50340a9-85ab-42a8-b8ac-e62defd04313" unitFileUUID="019f583e-cb55-7c7c-bc98-6ab8f4b4c2be">
+			<pilot size="1" name="Sun-woo" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="971e5e43-b341-4e45-b558-ef59172ea10f" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="8" type="Clan Ammo ATM-12" shots="5"/>
+				<slot index="9" type="Clan Ammo ATM-12" shots="5"/>
+				<slot index="10" type="Clan Ammo ATM-12 ER" shots="5"/>
+				<slot index="11" type="Clan Ammo ATM-12 HE" shots="5"/>
+				<slot index="12" type="Clan Ammo ATM-12 HE" shots="5"/>
+			</location>
+			<location index="3"> Left Torso
+				<slot index="8" type="Clan Ammo ATM-12" shots="5"/>
+				<slot index="9" type="Clan Ammo ATM-12" shots="5"/>
+				<slot index="10" type="Clan Ammo ATM-12 ER" shots="5"/>
+				<slot index="11" type="Clan Ammo ATM-12 ER" shots="5"/>
+				<slot index="12" type="Clan Ammo ATM-12 HE" shots="5"/>
+			</location>
+			<Game id="1"/>
+		</entity>
+
+		<entity chassis="Butcherbird (Ion Sparrow)" model="C" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="b9be172c-0567-4868-9c17-4c34e2dac070" unitFileUUID="019f583e-d81d-75a5-8058-32b547bc8ba0">
+			<pilot size="1" name="Kaong" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="ca9422e0-4bda-4d2e-a93d-7acad6044c20" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire" autoeject="false"/>
+			<Game id="2"/>
+		</entity>
+
+		<entity chassis="Butcherbird (Ion Sparrow)" model="C" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="fd27c7cb-3574-40f4-961d-7a23a8e8e20f" unitFileUUID="019f583e-d81d-75a5-8058-32b547bc8ba0">
+			<pilot size="1" name="Dori" nick="" gender="FEMALE" clanperson="true" gunnery="3" piloting="5" externalId="10e2ec23-5fbf-4d90-abe2-4d8e6edfe267" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire" autoeject="false"/>
+			<Game id="3"/>
+		</entity>
+
+		<entity chassis="Sylph Battle Armor" model="(Upgrade)(Sqd5)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="3fa8fca2-dc36-4627-9ea3-b27037dd6d64" unitFileUUID="019f583e-a34d-7fa3-b66e-4585d591f281">
+			<pilot size="5" name="Bruce" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="a34b6254-30a6-4969-82c1-c0fd17692cd3" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+			<Conveyance id="1"/>
+			<Game id="6"/>
+		</entity>
+
+		<entity chassis="Sylph Battle Armor" model="(Upgrade)(Sqd5)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="0e8fc5a4-b254-4c6e-97dd-673cb8d1a756" unitFileUUID="019f583e-a34d-7fa3-b66e-4585d591f281">
+			<pilot size="5" name="Gaute" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="a305bcc7-9b59-43a7-9ee9-16a848bdeb71" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+			<Conveyance id="2"/>
+			<Game id="7"/>
+		</entity>
+
+		<entity chassis="Sylph Battle Armor" model="(Upgrade)(Sqd5)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="9c8a063f-019a-45c5-820d-a21a70564750" unitFileUUID="019f583e-a34d-7fa3-b66e-4585d591f281">
+			<pilot size="5" name="Glenn" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="894530ff-f305-46fb-9dc8-8df71b6101db" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+			<Conveyance id="3"/>
+			<Game id="8"/>
+		</entity>
+
+		<entity chassis="Sylph Battle Armor" model="(Upgrade)(Sqd5)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="4ebcae8a-6b42-4285-8201-a035cbbe8618" unitFileUUID="019f583e-a34d-7fa3-b66e-4585d591f281">
+			<pilot size="5" name="Sebastiana" nick="" gender="FEMALE" clanperson="true" gunnery="3" piloting="5" externalId="0add5d98-5789-4737-87cc-57a0e36924b1" ejected="false"/>
+			<Conveyance id="44"/>
+			<Game id="9"/>
+		</entity>
+
+		<entity chassis="Sylph Battle Armor" model="(Upgrade)(Sqd5)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="f34acf6b-f760-4554-b089-b82d8381343e" unitFileUUID="019f583e-a34d-7fa3-b66e-4585d591f281">
+			<pilot size="5" name="Karsten" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="f57d506d-a7ac-454b-8c2f-52601bab08c4" ejected="false"/>
+			<Conveyance id="45"/>
+			<Game id="10"/>
+		</entity>
+
+		<entity chassis="Kestrel VTOL" model="(Clan)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" elevation="1" externalId="c1efdfc0-3c96-4265-a24d-b4c6c98c1ad3" unitFileUUID="019f583e-e415-7bc1-91bb-ac5dc881097b">
+			<pilot size="2" name="Philip" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="b94a95bd-42d5-4cac-b638-f7d538244e90" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="Clan Machine Gun Ammo - Half" shots="100"/>
+			</location>
+			<Game id="11"/>
+		</entity>
+
+		<entity chassis="Kestrel VTOL" model="(Clan)" type="VTOL" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" elevation="1" externalId="ce2b2ad9-69fd-4444-bf63-eea53dcacaf9" unitFileUUID="019f583e-e415-7bc1-91bb-ac5dc881097b">
+			<pilot size="2" name="Nahee" nick="" gender="FEMALE" clanperson="true" gunnery="3" piloting="5" externalId="035e68cd-da79-4a11-8d5d-2770091cbd0f" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="Clan Machine Gun Ammo - Half" shots="100"/>
+			</location>
+			<Game id="12"/>
+		</entity>
+
+		<entity chassis="Koshi (Mist Lynx)" model="T" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="-1" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="fdc93bb6-6102-48e0-90a4-a400c0a59b7a" unitFileUUID="019f583e-dc27-7869-baf7-671f906d66cb">
+			<pilot size="1" name="Nathan" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="5" externalId="0d7d8a05-1fef-47a6-b0ae-dc9853dab053" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="4"> Right Arm
+				<slot index="8" type="Clan Ammo SRM-4" shots="25"/>
+			</location>
+			<location index="5"> Left Arm
+				<slot index="6" type="Clan Ammo LRM-10" shots="12"/>
+			</location>
+			<Game id="44"/>
+		</entity>
+
+		<entity chassis="Koshi (Mist Lynx)" model="T" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="-1" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="d8c099a1-32d1-4aa3-ad45-a8440d4dbf0c" unitFileUUID="019f583e-dc27-7869-baf7-671f906d66cb">
+			<pilot size="1" name="Pieternella-Jacoba" nick="" gender="FEMALE" clanperson="true" gunnery="3" piloting="5" externalId="fa62a69a-c1d4-4bc1-bbd8-18abed2b2d51" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="4"> Right Arm
+				<slot index="8" type="Clan Ammo SRM-4" shots="25"/>
+			</location>
+			<location index="5"> Left Arm
+				<slot index="6" type="Clan Ammo LRM-10" shots="12"/>
+			</location>
+			<Game id="45"/>
+		</entity>
+
+</unit>

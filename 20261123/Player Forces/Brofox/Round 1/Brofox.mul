@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="16589ef2-3cfb-4eb4-9e0e-55a6409994f0" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Cammi" nick="" gender="FEMALE" clanperson="true" gunnery="3" piloting="3" externalId="6ff5398c-8c2f-40d5-be10-e7f8bdb4f9f0" ejected="false" eiMode="Off"/>
+			<Game id="25"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="12ceea17-c047-4938-8e37-f877c63afee4" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Edha" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="3" externalId="9e00be12-db36-498d-98f8-e621e5e95469" ejected="false" eiMode="Off"/>
+			<Game id="26"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="e6d975d6-f58b-4a7e-9b34-99ff880f746b" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Andy" nick="" gender="MALE" clanperson="true" gunnery="3" piloting="3" externalId="9fcb7485-a3e3-4120-839f-bec5b7a9058a" ejected="false" eiMode="Off"/>
+			<Game id="27"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="aff92363-7e1f-432b-9c72-bffd58d670f1" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Patty" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="4" externalId="37c7016d-12bb-4b45-9287-99ab1964af78" ejected="false" eiMode="Off"/>
+			<Game id="28"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="174632ed-5227-434a-a861-0519b2c9e22d" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Ayca" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="4" externalId="2e1e78e4-1701-49a0-bd56-8c448b71a098" ejected="false" eiMode="Off"/>
+			<Game id="29"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="5d8ea80a-9c0a-4b2f-923c-948ef7ef8a50" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Frank" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="4" externalId="618f8bd7-d6f8-4fc1-9d6e-7796cdf50f5c" ejected="false" eiMode="Off"/>
+			<Game id="30"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="090b2458-74cd-4979-9030-c0314b03eb45" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Naima" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="4" externalId="c77d0637-1866-4c2a-a733-6be45f77b15a" ejected="false" eiMode="Off"/>
+			<Game id="31"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="32d3c90e-84b7-4e72-89ec-6bae2ff629ca" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Anukasa" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="4" externalId="f0baa80a-0d7e-4b4c-886a-b1eb0cb4948d" ejected="false" eiMode="Off"/>
+			<Game id="32"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="aa8eb754-e63e-4b4d-8e88-a6d3e65c3b13" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Zebina" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="4" externalId="d6c6fdb3-41b9-4cf7-afce-6cc1feb9641e" ejected="false" eiMode="Off"/>
+			<Game id="33"/>
+		</entity>
+
+		<entity chassis="Roc" model="" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="42963909-90ae-4c42-b26f-e509acd6be41" unitFileUUID="019f583e-e0ca-72bc-b0d0-27d90b8d6e66">
+			<pilot size="1" name="Stephen" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="4" externalId="5fe224b5-e8f8-4314-afff-2b5e269f5e03" ejected="false" eiMode="Off"/>
+			<Game id="34"/>
+		</entity>
+
+		<entity chassis="Loki Mk II (Hel)" model="B" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="e1cb40a4-3230-4e3b-8289-2a789b010600" unitFileUUID="019f583e-d2e2-74a9-9eb0-e78812bf76da">
+			<pilot size="1" name="Ssu-Chun" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="4" externalId="0103167b-a658-4dac-be40-13b6a9646d27" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="7" type="ISLongTomCannonAmmo" shots="5"/>
+				<slot index="8" type="ISLongTomCannonAmmo" shots="5"/>
+				<slot index="9" type="ISLongTomCannonAmmo" shots="5"/>
+			</location>
+			<Game id="35"/>
+		</entity>
+
+		<entity chassis="Dasher (Fire Moth)" model="H" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="8a23a335-7e30-449c-a2de-26b0f29d0f34" unitFileUUID="019f583e-c436-7941-a0f0-adf67c0d4f8a">
+			<pilot size="1" name="Ellarose" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="ee5a5dba-93b8-4314-954b-a30a7c2fbf1f" ejected="false" autoeject="false"/>
+			<Game id="36"/>
+		</entity>
+
+		<entity chassis="Dasher (Fire Moth)" model="H" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="53f5aef5-7e70-4981-828a-1c396fc402c5" unitFileUUID="019f583e-c436-7941-a0f0-adf67c0d4f8a">
+			<pilot size="1" name="Arto" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="90590590-4367-4c7b-9840-eb712bbc3caf" ejected="false" autoeject="false"/>
+			<Game id="37"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="cff2e492-4d20-473d-87b8-e602777cf609" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="Min-Had" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="b2fa2ab2-a270-4f0c-b87c-3a8b35e461ac" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Conveyance id="35"/>
+			<Game id="38"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="a37c7f17-5763-44cd-a45a-75bddb95daf2" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="Kate" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="377279fa-5489-47f9-9840-1501c15400a9" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Conveyance id="36"/>
+			<Game id="39"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="29d0c8d7-aa26-46ca-a383-69a669f31bfa" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="Kioi" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="057fbe67-4e06-4631-9b46-5d200cc70da5" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Conveyance id="37"/>
+			<Game id="40"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="c0bd0ff8-773f-475e-b745-1d8a8c43af46" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="Will" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="12f55662-2c2e-424a-91a7-a126c7419e0e" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Game id="41"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="0feb1855-3cbc-4ff3-bd2b-8066d28a1cfd" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="David" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="952f2825-8632-439f-be80-887d73402d7e" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Game id="42"/>
+		</entity>
+
+		<entity chassis="Elemental Battle Armor" model="[MicroPL](Sqd5)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="52f2406e-7eee-4863-b6b5-4d5ae1438dcf" unitFileUUID="019f583e-a1f5-7c73-8bdf-0c4ff9ffc00e">
+			<pilot size="5" name="Kristiina" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="09492c25-9d5b-4bfe-95c5-ce89121708f5" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="3" baAPMTypeName="InfantryAssaultRifle" />
+      The first slot in a location is at index="1".
+			<location index="0"> Point
+				<slot index="3" type="BA-SRM2 Ammo" shots="2"/>
+			</location>
+			<Game id="43"/>
+		</entity>
+
+</unit>

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="6dbf5024-11d1-45c8-ac0a-aca7247d6461" c3UUID="cd031407-28cf-4104-8b97-cc19c29319c5" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Juan Gervais" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="4aefc1fa-fbb1-4706-8249-4f83c43af14c" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="13"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="00005960-4fca-49aa-b283-8770e19aefd7" c3UUID="b8b79716-1d38-4976-a7d5-41901425a47a" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Evlampiya Rucinsky" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="7a2387e3-4980-4be9-bd35-e7e74b1871cd" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="14"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="cf6ed89a-8c7e-419c-962b-e645f49804c3" c3UUID="5e3fbb83-083a-45bd-976c-d233d26acb85" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Mateni Araluen" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="21a0064a-c975-4a50-9011-b52e6e8908ae" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="15"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="7045b1f1-60a3-4cdc-9f2e-6c06a54333ae" c3UUID="ebf7067d-3096-482d-bfda-0495cf0d717f" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Jack Wilhelm" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="f1cb8ffc-1153-4619-9266-a61de1fa4c23" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="16"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="c2513820-33f0-463a-b10c-4fcf71e03929" c3UUID="09bce923-dc24-4396-80cd-9a8c68eec87a" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Luther Von Heezik" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="905dd453-efe0-49b0-a718-422d096f255b" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="17"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="34fa253a-5700-409c-a4ca-955e969a389f" c3UUID="fae34667-4eeb-4610-9752-11eabb2abe21" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Geraldine Mamajanov" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="d85e1e62-7ea8-46ec-a6be-b1d96850be89" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="18"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="c5d6d5ec-eeda-40e0-96ca-d421b03ed4d3" c3UUID="38328730-2bba-4b5a-9a68-251dfe172b22" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Isabis Musajakawa" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="367bd482-656d-43b9-a54d-e44ca0d6826b" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="19"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="46360d48-44c3-4a1a-8efb-c0daa5ad9295" c3UUID="fb33baf2-8db1-4be4-9abb-201b3c6da2af" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Petero Makanaokeakua" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="a36aaa72-d294-4673-a819-1476628f921e" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="20"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="7c1a4dda-50bc-4e41-8b75-4a76f500af60" c3UUID="751ac42d-931b-4730-8084-acea79ccb895" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Tayebba Raje" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="4e817a43-1c4a-4343-80a7-a0340fd7165f" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="21"/>
+		</entity>
+
+		<entity chassis="AC/2 Carrier" model="(LB-X)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="9e46f4a3-ca3d-4f0d-b671-a87bc79027b1" c3UUID="062143c1-2ff0-499c-b960-2a87a8d1f0c2" unitFileUUID="019f583e-e39c-73f9-aa8f-a42b16cb2929">
+			<pilot size="4" name="Jake Avery" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="5" externalId="d7a2fcaf-041d-4abb-a1ad-a95dbca54a9e" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="2" type="IS LB 2-X AC Ammo" shots="45"/>
+				<slot index="3" type="IS LB 2-X Cluster Ammo" shots="45"/>
+				<slot index="4" type="IS LB 2-X Cluster Ammo" shots="45"/>
+			</location>
+			<Game id="22"/>
+		</entity>
+
+		<entity chassis="Orca" model="OC-1X" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="12" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="ee5ec395-a2ed-48f1-909e-4ef9fc950393" unitFileUUID="019f583e-e040-7c11-8f89-8364acfad8cc">
+			<pilot size="2" name="Hilda Wifstrand" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="ff931e02-8aad-4b16-981a-2cf0473d353c" ejected="false" edge="edge_when_headhit::edge_when_tac::edge_when_ko::edge_when_explosion::edge_when_masc_fails::edge_when_aero_alt_loss::edge_when_aero_explosion::edge_when_aero_ko::edge_when_aero_lucky_crit::edge_when_aero_nuke_crit::edge_when_aero_unit_cargo_lost::edge_when_aero_catastrophic::edge_when_tank_motive_crit::edge_when_tank_destroyed::edge_when_tank_turret_blown_off::edge_when_zipline::edge_when_eject_fails::edge_when_breach::edge_when_uac_jams_or_malfunctions::edge_when_risc_fail::edge_when_fire" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="7" type="ISSniperCannonAmmo" shots="10"/>
+				<slot index="8" type="ISSniperCannonAmmo" shots="10"/>
+			</location>
+			<location index="3"> Left Torso
+				<slot index="8" type="IS Ammo LRM-20" shots="6"/>
+				<slot index="9" type="IS Ammo LRM-20" shots="6"/>
+				<slot index="10" type="IS Ammo SRM-6" shots="15"/>
+				<slot index="11" type="IS Gauss Ammo" shots="8"/>
+			</location>
+			<Game id="24"/>
+		</entity>
+
+</unit>
