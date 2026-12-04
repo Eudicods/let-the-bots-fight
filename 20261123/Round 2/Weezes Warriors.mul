@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Helios" model="HEL-6RISC" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="d10086fb-6970-4f16-a88e-760302343bf6" c3UUID="8a0bbf6e-ad2c-44b8-8e8d-902fcf215393" unitFileUUID="019f583e-e020-701a-9974-e92be8232204">
+			<pilot size="1" name="Fikrce Robienayai" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="44a00bde-ce80-4ce3-804e-6f81cb2469e2" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="5" type="IS Ammo SRM-6 Inferno" shots="15"/>
+				<slot index="6" type="Clan Ammo SRM-6" shots="15"/>
+			</location>
+			<location index="4"> Right Arm
+				<slot index="6" type="ISPlasmaRifleAmmo" shots="10"/>
+			</location>
+			<Game id="1"/>
+		</entity>
+
+		<entity chassis="'Harvester Tripod'" model="R/H3L-3X" type="Tripod" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="cb6c9858-d988-4b87-ac5a-4d872f781346" unitFileUUID="019f583e-e016-73b2-a749-31e72db5a634">
+			<crew crewType="tripod" ejected="false" autoeject="true">
+				<crewMember slot="0" name="Tanja Paulin" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="1324ac81-86bc-4691-9dd6-0746854e1f2a"/>
+				<crewMember slot="1" name="Elizabeth Marshall" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="ff67d001-8dbc-45db-adf1-b1098806ea4b"/>
+			</crew>
+      The first slot in a location is at index="1".
+			<location index="4"> Right Arm
+				<slot index="4" type="CLPlasmaCannonAmmo" shots="10"/>
+				<slot index="5" type="CLPlasmaCannonAmmo" shots="10"/>
+			</location>
+			<location index="5"> Left Arm
+				<slot index="4" type="CLPlasmaCannonAmmo" shots="10"/>
+				<slot index="5" type="CLPlasmaCannonAmmo" shots="10"/>
+			</location>
+			<Game id="2"/>
+		</entity>
+
+		<entity chassis="'Harvester Tripod'" model="R/H3L-3X" type="Tripod" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="7dcab54b-a5a9-488f-8674-e81f1d0c5007" unitFileUUID="019f583e-e016-73b2-a749-31e72db5a634">
+			<crew crewType="tripod" ejected="false" autoeject="true">
+				<crewMember slot="0" name="Takuhiko Dehmel" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="c93f810e-8438-43c6-8b08-2eb03e11329f"/>
+				<crewMember slot="1" name="Hanushe McElroy" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="6" externalId="265cf289-3684-497e-ab0f-308abe7a38b6"/>
+			</crew>
+      The first slot in a location is at index="1".
+			<location index="4"> Right Arm
+				<slot index="4" type="CLPlasmaCannonAmmo" shots="10"/>
+				<slot index="5" type="CLPlasmaCannonAmmo" shots="10"/>
+			</location>
+			<location index="5"> Left Arm
+				<slot index="4" type="CLPlasmaCannonAmmo" shots="10"/>
+				<slot index="5" type="CLPlasmaCannonAmmo" shots="10"/>
+			</location>
+			<Game id="3"/>
+		</entity>
+
+		<entity chassis="Ajax Assault Tank" model="D" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="2192e0e9-5384-4d4e-a1c3-69f3c78246d1" unitFileUUID="019f583e-e5b0-7011-8788-76ab4bbd1af9">
+			<pilot size="6" name="Piri Navya" nick="" gender="MALE" clanperson="false" gunnery="3" piloting="4" externalId="966e45b0-a7f7-4096-a7bf-fd8966481536" ejected="false"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="3" type="ISArrowIVInferno-IVAmmo" shots="5"/>
+				<slot index="4" type="ISArrowIVInferno-IVAmmo" shots="5"/>
+				<slot index="5" type="ISArrowIVFuel-AirAmmo" shots="5"/>
+				<slot index="6" type="ISArrowIVAmmo" shots="5"/>
+				<slot index="7" type="IS Light Machine Gun Ammo - Half" shots="100"/>
+			</location>
+			<Game id="4"/>
+		</entity>
+
+		<entity chassis="Celerity" model="CLR-03-OD" type="Quad" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="6d433c72-3e0d-4d4c-a583-736fc04fa842" unitFileUUID="019f583e-d529-72e4-a075-2e2af341c186">
+			<pilot size="1" name="Samya Jayakar" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="32d386d6-4f9f-4d78-bb33-52fd310f2e2c" ejected="false" autoeject="true"/>
+			<Game id="5"/>
+		</entity>
+
+		<entity chassis="Celerity" model="CLR-03-OD" type="Quad" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="aeb3f882-8619-4ab4-baea-51c657d6cf11" unitFileUUID="019f583e-d529-72e4-a075-2e2af341c186">
+			<pilot size="1" name="Hikaru Kichida" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="f3773696-8a67-4956-b658-8e77b668202f" ejected="false" autoeject="true"/>
+			<Game id="6"/>
+		</entity>
+
+		<entity chassis="Celerity" model="CLR-03-OD" type="Quad" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="bde39a71-bb32-4edb-a02e-cfd6e24dd73f" unitFileUUID="019f583e-d529-72e4-a075-2e2af341c186">
+			<pilot size="1" name="Krtsna Saunak" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="545f6601-ba3b-49ad-8f58-17c9216b1636" ejected="false" autoeject="true"/>
+			<Game id="7"/>
+		</entity>
+
+		<entity chassis="Celerity" model="CLR-03-OD" type="Quad" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="1d9c9af2-7709-4fa8-a7a3-7373843843fd" unitFileUUID="019f583e-d529-72e4-a075-2e2af341c186">
+			<pilot size="1" name="Hazel Lai" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="bf567d01-9bad-42ac-a00f-e87bc8895160" ejected="false" autoeject="true"/>
+			<Game id="8"/>
+		</entity>
+
+		<entity chassis="Simian Battle Armor" model="[Flamer](Sqd4)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="c374b682-0b07-4e21-8813-12e08dac1baa" unitFileUUID="019f583e-a74e-7299-a906-54877338c136">
+			<pilot size="4" name="Kiriana Prudkin" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="95a8fb93-ec40-48da-a2eb-8a60c733a870" ejected="false"/>
+			<Conveyance id="5"/>
+			<Game id="9"/>
+		</entity>
+
+		<entity chassis="Simian Battle Armor" model="[Flamer](Sqd4)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="dd932c18-ef45-4537-8b0d-002134c02017" unitFileUUID="019f583e-a74e-7299-a906-54877338c136">
+			<pilot size="4" name="Rajko Oglethorpe" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="cde15e4f-ce7e-480a-8aee-90ab2c3dc2ec" ejected="false"/>
+			<Conveyance id="6"/>
+			<Game id="10"/>
+		</entity>
+
+		<entity chassis="Simian Battle Armor" model="[Flamer](Sqd4)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="91660f86-eb32-4419-9241-a5a9a4bbb98e" unitFileUUID="019f583e-a74e-7299-a906-54877338c136">
+			<pilot size="4" name="Carly Culshaw" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="f32415d0-cdcf-4d12-9dad-f055954196eb" ejected="false"/>
+			<Conveyance id="7"/>
+			<Game id="11"/>
+		</entity>
+
+		<entity chassis="Simian Battle Armor" model="[Flamer](Sqd4)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="ad77b976-761f-4196-a18a-f348a04776e9" unitFileUUID="019f583e-a74e-7299-a906-54877338c136">
+			<pilot size="4" name="Heli Kim" nick="" gender="FEMALE" clanperson="false" gunnery="4" piloting="5" externalId="9774d7d7-8644-479f-88ab-67c2e5ff5747" ejected="false"/>
+			<Conveyance id="8"/>
+			<Game id="12"/>
+		</entity>
+
+</unit>

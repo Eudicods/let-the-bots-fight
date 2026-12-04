@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<MAPSETUP>
+    <BOARDWIDTH>16</BOARDWIDTH>
+    <BOARDHEIGHT>17</BOARDHEIGHT>
+    <MAPWIDTH>3</MAPWIDTH>
+    <MAPHEIGHT>2</MAPHEIGHT>
+    <BOARDS>rotate:/unofficial/Razorback/16x17 Volcano Northwest</BOARDS>
+    <BOARDS>rotate:/unofficial/Drewbacca/16x17 Fire And Ice 1</BOARDS>
+    <BOARDS>rotate:/unofficial/Razorback/16x17 Volcano Northeast</BOARDS>
+    <BOARDS>/unofficial/Razorback/16x17 Volcano Northeast</BOARDS>
+    <BOARDS>/unofficial/Drewbacca/16x17 Fire And Ice 1</BOARDS>
+    <BOARDS>/unofficial/Razorback/16x17 Volcano Northwest</BOARDS>
+</MAPSETUP>
