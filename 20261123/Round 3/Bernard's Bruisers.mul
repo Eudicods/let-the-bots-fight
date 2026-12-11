@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Alpha Wolf" model="A" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="5b2864de-6acb-4aa0-a783-5baa2141048a" unitFileUUID="019f583e-dac2-7cf3-97ae-c48c114681fd">
+			<pilot size="1" name="Noor" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="62c3a6bf-4f36-42e7-af8c-d857b98e3781" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="7" type="Clan Streak SRM 6 Ammo" shots="15"/>
+			</location>
+			<location index="3"> Left Torso
+				<slot index="7" type="Clan Streak SRM 6 Ammo" shots="15"/>
+				<slot index="8" type="Coolant Pod" shots="1"/>
+			</location>
+			<Game id="1"/>
+		</entity>
+
+		<entity chassis="Ryoken III (Skinwalker)" model="C" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="9d0a9860-2fb5-4e75-a011-de1b9cad5497" unitFileUUID="019f583e-daba-7385-a2e3-cae4cc56d3d9">
+			<pilot size="1" name="Lewis" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="8aa90470-79f0-4434-84bf-8cc1ae37b4e3" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="2"> Right Torso
+				<slot index="3" type="ISPlasmaRifleAmmo" shots="10"/>
+				<slot index="4" type="ISPlasmaRifleAmmo" shots="10"/>
+			</location>
+			<location index="3"> Left Torso
+				<slot index="3" type="Clan Ammo ATM-9 ER" shots="7"/>
+				<slot index="4" type="Clan Ammo ATM-9 HE" shots="7"/>
+				<slot index="5" type="Clan Ammo ATM-9" shots="7"/>
+			</location>
+			<Game id="2"/>
+		</entity>
+
+		<entity chassis="Jackalope" model="JLP-BD" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="ac6ce3a4-4b7c-4c03-ad3d-9016c206808f" unitFileUUID="019f583e-d53d-735f-938f-07727c20e3f4">
+			<pilot size="1" name="Neung-uk" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="26059642-bcbc-4130-a1d8-2b8321bb498c" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="3"> Left Torso
+				<slot index="7" type="Clan Ammo ATM-6 HE" shots="10"/>
+			</location>
+			<Game id="3"/>
+		</entity>
+
+		<entity chassis="Jackalope" model="JLP-BD" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="ad0716cb-2bc1-495c-92fe-aa55ae31154a" unitFileUUID="019f583e-d53d-735f-938f-07727c20e3f4">
+			<pilot size="1" name="Felecia" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="f1dd4191-edd4-485e-8f77-3765746a4ba7" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="3"> Left Torso
+				<slot index="7" type="Clan Ammo ATM-6 ER" shots="10"/>
+			</location>
+			<Game id="4"/>
+		</entity>
+
+		<entity chassis="Jackalope" model="JLP-BD" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="2" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="d1aa278a-cdeb-4a5a-93d6-099b2a7abc5d" unitFileUUID="019f583e-d53d-735f-938f-07727c20e3f4">
+			<pilot size="1" name="Jeane" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="85589674-f55f-41b3-a94e-bf1bca15daf8" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="3"> Left Torso
+				<slot index="7" type="Clan Ammo ATM-6" shots="10"/>
+			</location>
+			<Game id="5"/>
+		</entity>
+
+</unit>

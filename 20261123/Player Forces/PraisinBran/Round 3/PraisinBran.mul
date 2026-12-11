@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<unit version="0.51.00.1" >
+
+		<entity chassis="Predator Tank Destroyer" model="(Elite)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="a328cdef-7346-4a62-8593-f91515d3744a" unitFileUUID="019f583e-e8ba-7341-962f-0d18b9085f90">
+			<pilot size="3" name="Mary Ward" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="738efb25-aaba-49c5-b6b8-95774242f7a4" ejected="false"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="2" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="46"/>
+		</entity>
+
+		<entity chassis="Star Adder (Blood Asp)" model="I" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="ef94d910-2548-408a-8202-92fcd84d2dcf" unitFileUUID="019f583e-db90-7334-98ec-1a0ce1f6f445">
+			<pilot size="1" name="Diane" nick="" gender="FEMALE" clanperson="true" gunnery="4" piloting="5" externalId="143e112c-0aa1-4e2e-8a30-19452e21dc55" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="3"> Left Torso
+				<slot index="7" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="8" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="9" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="10" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="47"/>
+		</entity>
+
+		<entity chassis="Star Adder (Blood Asp)" model="I" type="Biped" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="95b8cc45-5803-4a96-aa32-7ce3bad8a241" unitFileUUID="019f583e-db90-7334-98ec-1a0ce1f6f445">
+			<pilot size="1" name="Vaclav" nick="" gender="MALE" clanperson="true" gunnery="4" piloting="5" externalId="3e5f258c-f9a3-4dde-81db-f8facb776843" ejected="false" autoeject="false"/>
+      The first slot in a location is at index="1".
+			<location index="3"> Left Torso
+				<slot index="7" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="8" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="9" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="10" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="48"/>
+		</entity>
+
+		<entity chassis="Predator Tank Destroyer" model="(Elite)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="91f6c444-20ed-42a7-9e31-e37288389435" unitFileUUID="019f583e-e8ba-7341-962f-0d18b9085f90">
+			<pilot size="3" name="Giovani Ferri" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="5d10f835-65b6-41cf-936a-8d3f076b60e7" ejected="false"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="2" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="49"/>
+		</entity>
+
+		<entity chassis="Predator Tank Destroyer" model="(Elite)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="5eaabf12-2800-4306-bcaa-8429be1e04d2" unitFileUUID="019f583e-e8ba-7341-962f-0d18b9085f90">
+			<pilot size="3" name="Rebecca Anti" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="3b4f5952-1207-4ab6-bb31-b6af75ff6c39" ejected="false"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="2" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="50"/>
+		</entity>
+
+		<entity chassis="Predator Tank Destroyer" model="(Elite)" type="Tracked" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="79cd4a73-fc53-4eb0-9a5e-a774e6972033" unitFileUUID="019f583e-e8ba-7341-962f-0d18b9085f90">
+			<pilot size="3" name="Jamie Turunen" nick="" gender="FEMALE" clanperson="false" gunnery="3" piloting="5" externalId="f6ed6599-2bc3-402a-b526-2db4e6cb6f63" ejected="false"/>
+      <motive damage="0" penalty="0"/>
+      Tanks have special needs, so don't delete any ammo slots.
+      The first slot in a location is at index="1".
+			<location index="0"> Body
+				<slot index="1" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+				<slot index="2" type="ISImprovedHeavyGauss Ammo" shots="4"/>
+			</location>
+			<Game id="51"/>
+		</entity>
+
+		<entity chassis="Achileus Light Battle Armor" model="[Flamer](Sqd4)" type="Jump" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="0550a544-daaa-4f99-9818-f6880f11f4fc" unitFileUUID="019f583e-a185-783a-a706-48217ac1f149">
+			<pilot size="4" name="Nicolas Denis" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="5" externalId="e88d5687-8ad6-4c1f-8b49-b297a6748c73" ejected="false"/>
+			<antiPersonnelMount baAPMMountNum="1" baAPMTypeName="InfantryAssaultRifle" />
+			<Game id="52"/>
+		</entity>
+
+		<entity chassis="Anti-Infantry Unit" model="Second Lyran Armored Infantry" type="Motorized" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="f8c5e91e-5543-44eb-9e20-ff1108522b28" armorDivisor="2.0" unitFileUUID="019f583e-b673-7409-a46a-710580cec9df">
+			<pilot size="1" name="Rich Poccetti" nick="" gender="MALE" clanperson="false" gunnery="4" piloting="8" externalId="df01b7ce-1962-41e7-a810-442687166a77" ejected="false"/>
+			<Game id="53"/>
+		</entity>
+
+		<entity chassis="Anti-Infantry Unit" model="Second Lyran Armored Infantry" type="Motorized" commander="false" offboard="false" hidden="false" deployment="0" deploymentZone="6" deploymentZoneWidth="3" deploymentZoneOffset="0" deploymentZoneAnyNWx="-1" deploymentZoneAnyNWy="-1" deploymentZoneAnySEx="-1" deploymentZoneAnySEy="-1" neverDeployed="true" externalId="fc30426d-665c-4041-a601-1d7e95b425ce" armorDivisor="2.0" unitFileUUID="019f583e-b673-7409-a46a-710580cec9df">
+			<pilot size="1" name="Milica Vukasinov" nick="" gender="FEMALE" clanperson="false" gunnery="5" piloting="8" externalId="9066fce0-dbd7-46e6-9721-a157c0da8a3c" ejected="false"/>
+			<Game id="54"/>
+		</entity>
+
+</unit>
